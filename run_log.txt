@@ -14,7 +14,6 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
-last bar by download: {'QQQ': {'1y': ['2026-11-25', '2026-11-27', '2026-11-30'], '1mo': ['2026-11-25', '2026-11-27', '2026-11-30']}, 'XLK': {'1y': ['2026-11-25', '2026-11-27', '2026-11-30'], '1mo': ['2026-11-25', '2026-11-27', '2026-11-30']}, '^GSPC': {'1y': ['2026-11-25', '2026-11-27', '2026-11-30'], '1mo': ['2026-11-25', '2026-11-27', '2026-11-30']}, '2YY=F': {'1y': ['2026-11-29'], '1mo': ['2026-11-29']}, 'BTC-USD': {'1y': ['2026-11-29', '2026-11-30', '2026-12-01'], '1mo': ['2026-11-29', '2026-11-30', '2026-12-01']}}
-kept newer bars from the previous latest.json for 1 tickers
-final_through 2026-11-30; 564 tickers; missing 0; stale core []
-market.json: 132 assets; breadth sp500 501; screens drops 0 drops_5d 0 new_lows 0 near_lows 6; screen log 915 hits; thermo {'date': '2026-11-30', 'us10y': 4.923, 'us10y_5d_bp': 1.1, 'wti': 82.4, 'wti_1m': -0.1922, 'dxy_1m': 0.023, 'smh_qqq_1m': -0.1203, 'sp500_above_ma50': 0.622, 'ndx_above_ma50': 0.4554, 'vix': 21.96}
+last bar by download: {'QQQ': {'1y': ['2026-11-27', '2026-11-30', '2026-12-01'], '1mo': ['2026-11-27', '2026-11-30', '2026-12-01']}, 'XLK': {'1y': ['2026-11-27', '2026-11-30', '2026-12-01'], '1mo': ['2026-11-27', '2026-11-30', '2026-12-01']}, '^GSPC': {'1y': ['2026-11-27', '2026-11-30', '2026-12-01'], '1mo': ['2026-11-27', '2026-11-30', '2026-12-01']}, '2YY=F': {'1y': ['2026-11-29'], '1mo': ['2026-11-29']}, 'BTC-USD': {'1y': ['2026-11-30', '2026-12-01', '2026-12-02'], '1mo': ['2026-11-30', '2026-12-01', '2026-12-02']}}
+final_through 2026-12-01; 564 tickers; missing 0; stale core []
+market.json: 134 assets; breadth sp500 501; screens drops 0 drops_5d 0 new_lows 0 near_lows 5; screen log 920 hits; thermo {'date': '2026-12-01', 'us10y': 5.054, 'us10y_5d_bp': 13.6, 'wti': 86.41, 'wti_1m': -0.1701, 'dxy_1m': 0.0279, 'smh_qqq_1m': -0.0763, 'sp500_above_ma50': 0.626, 'ndx_above_ma50': 0.4752, 'vix': 19.26}
