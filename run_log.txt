@@ -1,3 +1,6 @@
+
+1 Failed download:
+['SMR']: OperationalError('database is locked')
 $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:

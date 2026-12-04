@@ -1,5 +1,5 @@
 # 行情数据表｜2026-12-03
-数据：Yahoo Finance，由 GitHub Actions 在 2026-12-04T10:49:18Z 生成；均为收盘后确认的日线数据。
+数据：Yahoo Finance，由 GitHub Actions 在 2026-12-04T11:33:46Z 生成；均为收盘后确认的日线数据。
 宽度只统计标普500 和纳指100 成分股（不是 NYSE/Nasdaq 全市场）。
 
 风险温度计：10年期 5.08%（5日 +23bp）｜WTI $84（1月 -12%）｜美元 1月 +3.1%｜SMH−QQQ 1月 -7.6pp｜标普500 高于50日线 64%｜VIX 18.5（历史见 thermo_history.csv）
