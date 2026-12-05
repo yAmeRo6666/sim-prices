@@ -1,6 +1,6 @@
 
 1 Failed download:
-['ACN']: OperationalError('database is locked')
+['AIQ']: OperationalError('database is locked')
 $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
