@@ -14,7 +14,7 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
-last bar by download: {'QQQ': {'1y': ['2026-12-03', '2026-12-04', '2026-12-07'], '1mo': ['2026-12-03', '2026-12-04', '2026-12-07']}, 'XLK': {'1y': ['2026-12-03', '2026-12-04', '2026-12-07'], '1mo': ['2026-12-03', '2026-12-04', '2026-12-07']}, '^GSPC': {'1y': ['2026-12-03', '2026-12-04', '2026-12-07'], '1mo': ['2026-12-03', '2026-12-04', '2026-12-07']}, '2YY=F': {'1y': ['2026-11-29'], '1mo': ['2026-11-29']}, 'BTC-USD': {'1y': ['2026-12-06', '2026-12-07', '2026-12-08'], '1mo': ['2026-12-06', '2026-12-07', '2026-12-08']}}
+last bar by download: {'QQQ': {'1y': ['2026-12-04', '2026-12-07', '2026-12-08'], '1mo': ['2026-12-04', '2026-12-07', '2026-12-08']}, 'XLK': {'1y': ['2026-12-04', '2026-12-07', '2026-12-08'], '1mo': ['2026-12-04', '2026-12-07', '2026-12-08']}, '^GSPC': {'1y': ['2026-12-04', '2026-12-07', '2026-12-08'], '1mo': ['2026-12-04', '2026-12-07', '2026-12-08']}, '2YY=F': {'1y': ['2026-11-29'], '1mo': ['2026-11-29']}, 'BTC-USD': {'1y': ['2026-12-06', '2026-12-07', '2026-12-08'], '1mo': ['2026-12-06', '2026-12-07', '2026-12-08']}}
 kept newer bars from the previous latest.json for 1 tickers
-final_through 2026-12-07; 566 tickers; missing 0; stale core []
-market.json: 144 assets; breadth sp500 501; screens drops 6 drops_5d 9 new_lows 6 near_lows 11; screen log 1012 hits; thermo {'date': '2026-12-07', 'us10y': 5.004, 'us10y_5d_bp': 8.1, 'wti': 81.59, 'wti_1m': -0.0987, 'dxy_1m': 0.0304, 'smh_qqq_1m': -0.0501, 'sp500_above_ma50': 0.608, 'ndx_above_ma50': 0.4752, 'vix': 23.26}
+final_through 2026-12-08; 566 tickers; missing 0; stale core []
+market.json: 154 assets; breadth sp500 501; screens drops 0 drops_5d 21 new_lows 5 near_lows 12; screen log 1050 hits; thermo {'date': '2026-12-08', 'us10y': 5.004, 'us10y_5d_bp': -5.0, 'wti': 82.28, 'wti_1m': -0.0941, 'dxy_1m': 0.0238, 'smh_qqq_1m': -0.0788, 'sp500_above_ma50': 0.582, 'ndx_above_ma50': 0.4752, 'vix': 21.83}
