@@ -14,7 +14,7 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
-last bar by download: {'QQQ': {'1y': ['2026-12-04', '2026-12-07', '2026-12-08'], '1mo': ['2026-12-04', '2026-12-07', '2026-12-08']}, 'XLK': {'1y': ['2026-12-04', '2026-12-07', '2026-12-08'], '1mo': ['2026-12-04', '2026-12-07', '2026-12-08']}, '^GSPC': {'1y': ['2026-12-07', '2026-12-08', '2026-12-09'], '1mo': ['2026-12-07', '2026-12-08', '2026-12-09']}, '2YY=F': {'1y': ['2026-12-09'], '1mo': ['2026-12-09']}, 'BTC-USD': {'1y': ['2026-12-07', '2026-12-08', '2026-12-10'], '1mo': ['2026-12-07', '2026-12-08', '2026-12-10']}}
+last bar by download: {'QQQ': {'1y': ['2026-12-07', '2026-12-08', '2026-12-09'], '1mo': ['2026-12-07', '2026-12-08', '2026-12-09']}, 'XLK': {'1y': ['2026-12-07', '2026-12-08', '2026-12-09'], '1mo': ['2026-12-07', '2026-12-08', '2026-12-09']}, '^GSPC': {'1y': ['2026-12-07', '2026-12-08', '2026-12-09'], '1mo': ['2026-12-07', '2026-12-08', '2026-12-09']}, '2YY=F': {'1y': ['2026-12-09'], '1mo': ['2026-12-09']}, 'BTC-USD': {'1y': ['2026-12-07', '2026-12-08', '2026-12-10'], '1mo': ['2026-12-07', '2026-12-08', '2026-12-10']}}
 kept newer bars from the previous latest.json for 1 tickers
-final_through 2026-12-09; 566 tickers; missing 0; stale core ['QQQ', 'SMH', 'AVGO', 'MU', 'VOO']
-market.json: 115 assets; breadth sp500 None; screens drops 0 drops_5d 0 new_lows 0 near_lows 0; screen log 1050 hits; thermo {'date': '2026-12-09', 'us10y': 4.937, 'us10y_5d_bp': -13.9, 'wti': 81.73, 'wti_1m': -0.059, 'dxy_1m': 0.0291, 'smh_qqq_1m': None, 'sp500_above_ma50': None, 'ndx_above_ma50': None, 'vix': 20.73}
+final_through 2026-12-09; 566 tickers; missing 0; stale core []
+market.json: 144 assets; breadth sp500 501; screens drops 0 drops_5d 6 new_lows 6 near_lows 12; screen log 1074 hits; thermo {'date': '2026-12-09', 'us10y': 4.937, 'us10y_5d_bp': -13.9, 'wti': 81.68, 'wti_1m': -0.0595, 'dxy_1m': 0.0297, 'smh_qqq_1m': -0.0682, 'sp500_above_ma50': 0.57, 'ndx_above_ma50': 0.4851, 'vix': 20.73}
