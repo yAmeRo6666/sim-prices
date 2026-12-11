@@ -1,12 +1,15 @@
+$KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
-['XLU']: OperationalError('database is locked')
-Failed to get ticker 'DLTR' reason: Expecting value: line 1 column 1 (char 0)
+['KVUE']: possibly delisted; no price data found  (period=1mo)
 $KVUE: possibly delisted; no price data found  (period=1mo)
-$UDR: possibly delisted; no price data found  (period=1mo)
 
-2 Failed downloads:
-['KVUE', 'UDR']: possibly delisted; no price data found  (period=1mo)
+1 Failed download:
+['KVUE']: possibly delisted; no price data found  (period=1mo)
+$KVUE: possibly delisted; no price data found  (period=1mo)
+
+1 Failed download:
+['KVUE']: possibly delisted; no price data found  (period=1mo)
 $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
