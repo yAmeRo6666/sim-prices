@@ -14,7 +14,7 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
-last bar by download: {'QQQ': {'1y': ['2026-12-09', '2026-12-10', '2026-12-11'], '1mo': ['2026-12-09', '2026-12-10', '2026-12-11']}, 'XLK': {'1y': ['2026-12-09', '2026-12-10', '2026-12-11'], '1mo': ['2026-12-09', '2026-12-10', '2026-12-11']}, '^GSPC': {'1y': ['2026-12-09', '2026-12-10', '2026-12-11'], '1mo': ['2026-12-09', '2026-12-10', '2026-12-11']}, '2YY=F': {'1y': ['2026-12-10'], '1mo': ['2026-12-10']}, 'BTC-USD': {'1y': ['2026-12-10', '2026-12-11', '2026-12-13'], '1mo': ['2026-12-10', '2026-12-11', '2026-12-13']}}
+last bar by download: {'QQQ': {'1y': ['2026-12-11', '2026-12-14', '2026-12-15'], '1mo': ['2026-12-11', '2026-12-14', '2026-12-15']}, 'XLK': {'1y': ['2026-12-11', '2026-12-14', '2026-12-15'], '1mo': ['2026-12-11', '2026-12-14', '2026-12-15']}, '^GSPC': {'1y': ['2026-12-11', '2026-12-14', '2026-12-15'], '1mo': ['2026-12-11', '2026-12-14', '2026-12-15']}, '2YY=F': {'1y': ['2026-12-10'], '1mo': ['2026-12-10']}, 'BTC-USD': {'1y': ['2026-12-13', '2026-12-14', '2026-12-15'], '1mo': ['2026-12-13', '2026-12-14', '2026-12-15']}}
 kept newer bars from the previous latest.json for 1 tickers
-final_through 2026-12-11; 566 tickers; missing 0; stale core []
-market.json: 176 assets; breadth sp500 501; screens drops 3 drops_5d 27 new_lows 17 near_lows 29; screen log 1231 hits; thermo {'date': '2026-12-11', 'us10y': 4.883, 'us10y_5d_bp': -13.9, 'wti': 77.2, 'wti_1m': -0.1078, 'dxy_1m': 0.0253, 'smh_qqq_1m': -0.0855, 'sp500_above_ma50': 0.4032, 'ndx_above_ma50': 0.3267, 'vix': 23.25}
+final_through 2026-12-14; 566 tickers; missing 0; stale core []
+market.json: 186 assets; breadth sp500 501; screens drops 2 drops_5d 16 new_lows 21 near_lows 28; screen log 1298 hits; thermo {'date': '2026-12-14', 'us10y': 4.859, 'us10y_5d_bp': -14.5, 'wti': 77.52, 'wti_1m': -0.1264, 'dxy_1m': 0.0267, 'smh_qqq_1m': -0.0912, 'sp500_above_ma50': 0.3493, 'ndx_above_ma50': 0.2871, 'vix': 24.61}
