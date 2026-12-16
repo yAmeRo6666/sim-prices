@@ -14,32 +14,7 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
-stooq QQQ: <urlopen error timed out>
-stooq SMH: <urlopen error timed out>
-stooq AVGO: <urlopen error timed out>
-stooq MU: <urlopen error timed out>
-stooq VOO: <urlopen error timed out>
-stooq LULU: <urlopen error timed out>
-stooq KRUS: <urlopen error timed out>
-stooq SHAK: <urlopen error timed out>
-stooq MCD: <urlopen error timed out>
-stooq NFLX: <urlopen error timed out>
-stooq INTU: <urlopen error timed out>
-stooq DAL: <urlopen error timed out>
-stooq HD: <urlopen error timed out>
-stooq ALK: <urlopen error timed out>
-stooq AAL: <urlopen error timed out>
-stooq DASH: <urlopen error timed out>
-stooq SPY: <urlopen error timed out>
-stooq IWM: <urlopen error timed out>
-stooq XLE: <urlopen error timed out>
-stooq SOXX: <urlopen error timed out>
-stooq QQQ: <urlopen error timed out>
-stooq SMH: <urlopen error timed out>
-stooq AVGO: <urlopen error timed out>
-stooq MU: <urlopen error timed out>
-stooq VOO: <urlopen error timed out>
-last bar by download: {'QQQ': {'1y': ['2026-12-10', '2026-12-11', '2026-12-14'], '1mo': ['2026-12-10', '2026-12-11', '2026-12-14']}, 'XLK': {'1y': ['2026-12-10', '2026-12-11', '2026-12-14'], '1mo': ['2026-12-10', '2026-12-11', '2026-12-14']}, '^GSPC': {'1y': ['2026-12-10', '2026-12-11', '2026-12-14'], '1mo': ['2026-12-10', '2026-12-11', '2026-12-14']}, '2YY=F': {'1y': ['2026-12-10'], '1mo': ['2026-12-10']}, 'BTC-USD': {'1y': ['2026-12-14', '2026-12-15', '2026-12-16'], '1mo': ['2026-12-14', '2026-12-15', '2026-12-16']}}
+last bar by download: {'QQQ': {'1y': ['2026-12-14', '2026-12-15', '2026-12-16'], '1mo': ['2026-12-14', '2026-12-15', '2026-12-16']}, 'XLK': {'1y': ['2026-12-14', '2026-12-15', '2026-12-16'], '1mo': ['2026-12-14', '2026-12-15', '2026-12-16']}, '^GSPC': {'1y': ['2026-12-14', '2026-12-15', '2026-12-16'], '1mo': ['2026-12-14', '2026-12-15', '2026-12-16']}, '2YY=F': {'1y': ['2026-12-10'], '1mo': ['2026-12-10']}, 'BTC-USD': {'1y': ['2026-12-14', '2026-12-15', '2026-12-16'], '1mo': ['2026-12-14', '2026-12-15', '2026-12-16']}}
 kept newer bars from the previous latest.json for 1 tickers
-final_through 2026-12-15; 566 tickers; missing 0; stale core ['QQQ', 'SMH', 'AVGO', 'MU', 'VOO']
-market.json: 116 assets; breadth sp500 1; screens drops 0 drops_5d 0 new_lows 0 near_lows 1; screen log 1299 hits; thermo {'date': '2026-12-15', 'us10y': None, 'us10y_5d_bp': None, 'wti': 76.08, 'wti_1m': -0.1409, 'dxy_1m': None, 'smh_qqq_1m': None, 'sp500_above_ma50': 0.0, 'ndx_above_ma50': None, 'vix': None}
+final_through 2026-12-16; 566 tickers; missing 0; stale core []
+market.json: 191 assets; breadth sp500 501; screens drops 0 drops_5d 30 new_lows 13 near_lows 30; screen log 1372 hits; thermo {'date': '2026-12-16', 'us10y': 4.895, 'us10y_5d_bp': -4.2, 'wti': 78.84, 'wti_1m': -0.0803, 'dxy_1m': 0.0294, 'smh_qqq_1m': -0.0296, 'sp500_above_ma50': 0.2814, 'ndx_above_ma50': 0.2574, 'vix': 23.72}
