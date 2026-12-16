@@ -1,6 +1,3 @@
-
-1 Failed download:
-['ALLE']: OperationalError('database is locked')
 $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
@@ -17,7 +14,7 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
-last bar by download: {'QQQ': {'1y': ['2026-12-10', '2026-12-11', '2026-12-14'], '1mo': ['2026-12-10', '2026-12-11', '2026-12-14']}, 'XLK': {'1y': ['2026-12-10', '2026-12-11', '2026-12-14'], '1mo': ['2026-12-10', '2026-12-11', '2026-12-14']}, '^GSPC': {'1y': ['2026-12-10', '2026-12-11', '2026-12-14'], '1mo': ['2026-12-10', '2026-12-11', '2026-12-14']}, '2YY=F': {'1y': ['2026-12-10'], '1mo': ['2026-12-10']}, 'BTC-USD': {'1y': ['2026-12-13', '2026-12-14', '2026-12-16'], '1mo': ['2026-12-13', '2026-12-14', '2026-12-16']}}
+last bar by download: {'QQQ': {'1y': ['2026-12-10', '2026-12-11', '2026-12-14'], '1mo': ['2026-12-10', '2026-12-11', '2026-12-14']}, 'XLK': {'1y': ['2026-12-10', '2026-12-11', '2026-12-14'], '1mo': ['2026-12-10', '2026-12-11', '2026-12-14']}, '^GSPC': {'1y': ['2026-12-10', '2026-12-11', '2026-12-14'], '1mo': ['2026-12-10', '2026-12-11', '2026-12-14']}, '2YY=F': {'1y': ['2026-12-10'], '1mo': ['2026-12-10']}, 'BTC-USD': {'1y': ['2026-12-14', '2026-12-15', '2026-12-16'], '1mo': ['2026-12-14', '2026-12-15', '2026-12-16']}}
 kept newer bars from the previous latest.json for 1 tickers
 final_through 2026-12-15; 566 tickers; missing 0; stale core ['QQQ', 'SMH', 'AVGO', 'MU', 'VOO']
-market.json: 115 assets; breadth sp500 None; screens drops 0 drops_5d 0 new_lows 0 near_lows 0; screen log 1298 hits; thermo {'date': '2026-12-15', 'us10y': 4.839, 'us10y_5d_bp': -16.5, 'wti': 76.08, 'wti_1m': -0.1409, 'dxy_1m': None, 'smh_qqq_1m': None, 'sp500_above_ma50': None, 'ndx_above_ma50': None, 'vix': 25.4}
+market.json: 116 assets; breadth sp500 1; screens drops 0 drops_5d 0 new_lows 0 near_lows 1; screen log 1299 hits; thermo {'date': '2026-12-15', 'us10y': None, 'us10y_5d_bp': None, 'wti': 76.08, 'wti_1m': -0.1409, 'dxy_1m': None, 'smh_qqq_1m': None, 'sp500_above_ma50': 0.0, 'ndx_above_ma50': None, 'vix': None}
