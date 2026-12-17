@@ -1,6 +1,6 @@
 
 1 Failed download:
-['AMZN']: OperationalError('database is locked')
+['LULU']: OperationalError('database is locked')
 $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
@@ -20,4 +20,4 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 last bar by download: {'QQQ': {'1y': ['2026-12-15', '2026-12-16', '2026-12-17'], '1mo': ['2026-12-15', '2026-12-16', '2026-12-17']}, 'XLK': {'1y': ['2026-12-15', '2026-12-16', '2026-12-17'], '1mo': ['2026-12-15', '2026-12-16', '2026-12-17']}, '^GSPC': {'1y': ['2026-12-15', '2026-12-16', '2026-12-17'], '1mo': ['2026-12-15', '2026-12-16', '2026-12-17']}, '2YY=F': {'1y': ['2026-12-10'], '1mo': ['2026-12-10']}, 'BTC-USD': {'1y': ['2026-12-15', '2026-12-16', '2026-12-17'], '1mo': ['2026-12-15', '2026-12-16', '2026-12-17']}}
 kept newer bars from the previous latest.json for 1 tickers
 final_through 2026-12-17; 566 tickers; missing 0; stale core []
-market.json: 159 assets; breadth sp500 501; screens drops 0 drops_5d 6 new_lows 2 near_lows 29; screen log 1409 hits; thermo {'date': '2026-12-17', 'us10y': 4.971, 'us10y_5d_bp': 4.2, 'wti': 80.58, 'wti_1m': -0.0631, 'dxy_1m': 0.0247, 'smh_qqq_1m': 0.0019, 'sp500_above_ma50': 0.3433, 'ndx_above_ma50': 0.3762, 'vix': 20.39}
+market.json: 159 assets; breadth sp500 501; screens drops 0 drops_5d 6 new_lows 2 near_lows 29; screen log 1409 hits; thermo {'date': '2026-12-17', 'us10y': 4.971, 'us10y_5d_bp': 4.2, 'wti': 80.62, 'wti_1m': -0.0627, 'dxy_1m': 0.0248, 'smh_qqq_1m': 0.0019, 'sp500_above_ma50': 0.3433, 'ndx_above_ma50': 0.3762, 'vix': 20.38}
