@@ -6,11 +6,11 @@ ADP,Automatic Data Processing
 ADSK,Autodesk
 AEP,American Electric Power
 ALAB,Astera Labs
-ALNY,Alnylam Pharmaceuticals
 AMAT,Applied Materials
 AMD,Advanced Micro Devices
 AMGN,Amgen
 AMZN,Amazon
+ANT,Anthropic
 APP,AppLovin
 ARM,Arm Holdings
 ASML,ASML Holding
@@ -25,13 +25,11 @@ CMCSA,Comcast
 COST,Costco
 CPRT,Copart
 CRWD,CrowdStrike
-CRWV,CoreWeave
 CSCO,Cisco
 CSX,CSX Corporation
 CTAS,Cintas
 DASH,DoorDash
 DDOG,Datadog
-DXCM,DexCom
 EXC,Exelon
 FANG,Diamondback Energy
 FAST,Fastenal
@@ -39,8 +37,10 @@ FER,Ferrovial
 FTNT,Fortinet
 GEHC,GE HealthCare
 GILD,Gilead Sciences
+GM,General Motors
 GOOG,Alphabet Inc. (Class C)
 GOOGL,Alphabet Inc. (Class A)
+HLT,Hilton Worldwide
 HON,Honeywell Technologies
 HONA,Honeywell Aerospace
 IDXX,Idexx Laboratories
@@ -49,11 +49,12 @@ INTU,Intuit
 ISRG,Intuitive Surgical
 KDP,Keurig Dr Pepper
 KLAC,KLA Corporation
+KMB,Kimberly-Clark
 LIN,Linde plc
 LITE,Lumentum
 LRCX,Lam Research
 MAR,Marriott International
-MCHP,Microchip Technology
+MDLN,Medline Inc.
 MDLZ,Mondelez International
 MELI,Mercado Libre
 META,Meta Platforms
@@ -68,7 +69,6 @@ NBIS,Nebius Group
 NFLX,"Netflix, Inc."
 NVDA,Nvidia
 NXPI,NXP Semiconductors
-ODFL,Old Dominion Freight Line
 ORLY,O'Reilly Automotive
 PANW,Palo Alto Networks
 PAYX,Paychex
