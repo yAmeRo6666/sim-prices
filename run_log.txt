@@ -15,6 +15,6 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
 last bar by download: {'QQQ': {'1y': ['2026-12-17', '2026-12-18', '2026-12-21'], '1mo': ['2026-12-17', '2026-12-18', '2026-12-21']}, 'XLK': {'1y': ['2026-12-17', '2026-12-18', '2026-12-21'], '1mo': ['2026-12-17', '2026-12-18', '2026-12-21']}, '^GSPC': {'1y': ['2026-12-18', '2026-12-21', '2026-12-22'], '1mo': ['2026-12-18', '2026-12-21', '2026-12-22']}, '2YY=F': {'1y': ['2026-12-21'], '1mo': ['2026-12-21']}, 'BTC-USD': {'1y': ['2026-12-20', '2026-12-21', '2026-12-23'], '1mo': ['2026-12-20', '2026-12-21', '2026-12-23']}}
-kept newer bars from the previous latest.json for 564 tickers
+kept newer bars from the previous latest.json for 563 tickers
 final_through 2026-12-22; 566 tickers; missing 0; stale core []
-market.json: 144 assets; breadth sp500 501; screens drops 5 drops_5d 1 new_lows 2 near_lows 11; screen log 1476 hits; thermo {'date': '2026-12-22', 'us10y': 5.011, 'us10y_5d_bp': 17.2, 'wti': 84.2, 'wti_1m': 0.0026, 'dxy_1m': 0.0226, 'smh_qqq_1m': 0.0096, 'sp500_above_ma50': 0.3992, 'ndx_above_ma50': 0.39, 'vix': 17.35}
+market.json: 144 assets; breadth sp500 501; screens drops 5 drops_5d 1 new_lows 2 near_lows 11; screen log 1476 hits; thermo {'date': '2026-12-22', 'us10y': 5.011, 'us10y_5d_bp': 17.2, 'wti': 84.17, 'wti_1m': 0.0023, 'dxy_1m': 0.0229, 'smh_qqq_1m': 0.0096, 'sp500_above_ma50': 0.3992, 'ndx_above_ma50': 0.39, 'vix': 17.35}
