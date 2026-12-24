@@ -14,7 +14,7 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
-last bar by download: {'QQQ': {'1y': ['2026-12-18', '2026-12-21', '2026-12-23'], '1mo': ['2026-12-18', '2026-12-21', '2026-12-23']}, 'XLK': {'1y': ['2026-12-18', '2026-12-21', '2026-12-23'], '1mo': ['2026-12-18', '2026-12-21', '2026-12-23']}, '^GSPC': {'1y': ['2026-12-18', '2026-12-21', '2026-12-23'], '1mo': ['2026-12-18', '2026-12-21', '2026-12-23']}, '2YY=F': {'1y': ['2026-12-21'], '1mo': ['2026-12-21']}, 'BTC-USD': {'1y': ['2026-12-21', '2026-12-22', '2026-12-23'], '1mo': ['2026-12-21', '2026-12-22', '2026-12-23']}}
+last bar by download: {'QQQ': {'1y': ['2026-12-21', '2026-12-22', '2026-12-23'], '1mo': ['2026-12-21', '2026-12-22', '2026-12-23']}, 'XLK': {'1y': ['2026-12-21', '2026-12-22', '2026-12-23'], '1mo': ['2026-12-21', '2026-12-22', '2026-12-23']}, '^GSPC': {'1y': ['2026-12-21', '2026-12-22', '2026-12-23'], '1mo': ['2026-12-21', '2026-12-22', '2026-12-23']}, '2YY=F': {'1y': ['2026-12-21'], '1mo': ['2026-12-21']}, 'BTC-USD': {'1y': ['2026-12-21', '2026-12-22', '2026-12-24'], '1mo': ['2026-12-21', '2026-12-22', '2026-12-24']}}
 kept newer bars from the previous latest.json for 1 tickers
 final_through 2026-12-23; 566 tickers; missing 0; stale core []
-market.json: 137 assets; breadth sp500 501; screens drops 0 drops_5d 0 new_lows 0 near_lows 10; screen log 1486 hits; thermo {'date': '2026-12-23', 'us10y': 5.028, 'us10y_5d_bp': 18.9, 'wti': 81.26, 'wti_1m': 0.0136, 'dxy_1m': 0.0244, 'smh_qqq_1m': -0.0588, 'sp500_above_ma50': 0.4591, 'ndx_above_ma50': 0.43, 'vix': 15.68}
+market.json: 137 assets; breadth sp500 501; screens drops 0 drops_5d 0 new_lows 0 near_lows 10; screen log 1486 hits; thermo {'date': '2026-12-23', 'us10y': 5.028, 'us10y_5d_bp': 13.3, 'wti': 81.19, 'wti_1m': 0.0127, 'dxy_1m': 0.0195, 'smh_qqq_1m': -0.0588, 'sp500_above_ma50': 0.4591, 'ndx_above_ma50': 0.43, 'vix': 15.68}
