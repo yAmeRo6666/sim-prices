@@ -1,3 +1,6 @@
+
+1 Failed download:
+['ADSK']: OperationalError('database is locked')
 $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
@@ -14,7 +17,7 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
-last bar by download: {'QQQ': {'1y': ['2026-12-22', '2026-12-23', '2026-12-24'], '1mo': ['2026-12-22', '2026-12-23', '2026-12-24']}, 'XLK': {'1y': ['2026-12-22', '2026-12-23', '2026-12-24'], '1mo': ['2026-12-22', '2026-12-23', '2026-12-24']}, '^GSPC': {'1y': ['2026-12-22', '2026-12-23', '2026-12-24'], '1mo': ['2026-12-22', '2026-12-23', '2026-12-24']}, '2YY=F': {'1y': ['2026-12-21'], '1mo': ['2026-12-21']}, 'BTC-USD': {'1y': ['2026-12-23', '2026-12-24', '2026-12-25'], '1mo': ['2026-12-23', '2026-12-24', '2026-12-25']}}
+last bar by download: {'QQQ': {'1y': ['2026-12-22', '2026-12-23', '2026-12-24'], '1mo': ['2026-12-22', '2026-12-23', '2026-12-24']}, 'XLK': {'1y': ['2026-12-22', '2026-12-23', '2026-12-24'], '1mo': ['2026-12-22', '2026-12-23', '2026-12-24']}, '^GSPC': {'1y': ['2026-12-22', '2026-12-23', '2026-12-24'], '1mo': ['2026-12-22', '2026-12-23', '2026-12-24']}, '2YY=F': {'1y': ['2026-12-21'], '1mo': ['2026-12-21']}, 'BTC-USD': {'1y': ['2026-12-23', '2026-12-24', '2026-12-26'], '1mo': ['2026-12-23', '2026-12-24', '2026-12-26']}}
 kept newer bars from the previous latest.json for 1 tickers
 final_through 2026-12-24; 566 tickers; missing 0; stale core []
 market.json: 139 assets; breadth sp500 501; screens drops 0 drops_5d 8 new_lows 0 near_lows 5; screen log 1499 hits; thermo {'date': '2026-12-24', 'us10y': 5.028, 'us10y_5d_bp': 5.7, 'wti': 80.93, 'wti_1m': -0.0137, 'dxy_1m': 0.0217, 'smh_qqq_1m': -0.0157, 'sp500_above_ma50': 0.521, 'ndx_above_ma50': 0.48, 'vix': 14.82}
