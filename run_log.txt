@@ -1,11 +1,7 @@
-$KVUE: possibly delisted; no price data found  (period=1mo)
+$IP: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
-['KVUE']: possibly delisted; no price data found  (period=1mo)
-$KVUE: possibly delisted; no price data found  (period=1mo)
-
-1 Failed download:
-['KVUE']: possibly delisted; no price data found  (period=1mo)
+['IP']: possibly delisted; no price data found  (period=1mo)
 $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
