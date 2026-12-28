@@ -1,3 +1,4 @@
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
 $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
@@ -14,7 +15,11 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
-last bar by download: {'QQQ': {'1y': ['2026-12-22', '2026-12-23', '2026-12-24'], '1mo': ['2026-12-22', '2026-12-23', '2026-12-24']}, 'XLK': {'1y': ['2026-12-22', '2026-12-23', '2026-12-24'], '1mo': ['2026-12-22', '2026-12-23', '2026-12-24']}, '^GSPC': {'1y': ['2026-12-22', '2026-12-23', '2026-12-24'], '1mo': ['2026-12-22', '2026-12-23', '2026-12-24']}, '2YY=F': {'1y': ['2026-12-21'], '1mo': ['2026-12-21']}, 'BTC-USD': {'1y': ['2026-12-24', '2026-12-25', '2026-12-26'], '1mo': ['2026-12-24', '2026-12-25', '2026-12-26']}}
+sp500.csv: 501 tickers from https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+ndx.csv: https://en.wikipedia.org/wiki/Nasdaq-100 gave only 0 tickers; tables seen [(11, ['0', '1']), (2, ['Category', 'All-Time Highs', 'All-Time Highs.1']), (41, ['Year', 'Closing level', 'Change in Index in Points', 'Change in Index in\xa0%']), (31, ['Milestone (closing)', 'Date of Record (closing)', 'Trading Days']), (3, ['Milestone (closing)', 'Date of Record (closing)', 'Trading Days']), (1, ['vteList of NASDAQ-100 companies', 'vteList of NASDAQ-100 companies.1'])]
+ndx.csv: https://en.wikipedia.org/wiki/List_of_Nasdaq-100_companies failed: HTTP Error 404: Not Found
+ndx.csv: 101 tickers from https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies
+last bar by download: {'QQQ': {'1y': ['2026-12-23', '2026-12-24', '2026-12-28'], '1mo': ['2026-12-23', '2026-12-24', '2026-12-28']}, 'XLK': {'1y': ['2026-12-23', '2026-12-24', '2026-12-28'], '1mo': ['2026-12-23', '2026-12-24', '2026-12-28']}, '^GSPC': {'1y': ['2026-12-23', '2026-12-24', '2026-12-28'], '1mo': ['2026-12-23', '2026-12-24', '2026-12-28']}, '2YY=F': {'1y': ['2026-12-21'], '1mo': ['2026-12-21']}, 'BTC-USD': {'1y': ['2026-12-26', '2026-12-27', '2026-12-28'], '1mo': ['2026-12-26', '2026-12-27', '2026-12-28']}}
 kept newer bars from the previous latest.json for 1 tickers
-final_through 2026-12-24; 566 tickers; missing 0; stale core []
-market.json: 139 assets; breadth sp500 501; screens drops 0 drops_5d 8 new_lows 0 near_lows 5; screen log 1499 hits; thermo {'date': '2026-12-24', 'us10y': 5.028, 'us10y_5d_bp': 5.7, 'wti': 80.93, 'wti_1m': -0.0137, 'dxy_1m': 0.0217, 'smh_qqq_1m': -0.0157, 'sp500_above_ma50': 0.521, 'ndx_above_ma50': 0.48, 'vix': 14.82}
+final_through 2026-12-28; 568 tickers; missing 0; stale core []
+market.json: 140 assets; breadth sp500 501; screens drops 0 drops_5d 5 new_lows 0 near_lows 6; screen log 1510 hits; thermo {'date': '2026-12-28', 'us10y': 5.036, 'us10y_5d_bp': 5.7, 'wti': 80.18, 'wti_1m': -0.0418, 'dxy_1m': 0.0266, 'smh_qqq_1m': -0.0009, 'sp500_above_ma50': 0.517, 'ndx_above_ma50': 0.47, 'vix': 15.43}
