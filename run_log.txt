@@ -1,3 +1,6 @@
+
+1 Failed download:
+['HACK']: OperationalError('database is locked')
 $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
@@ -14,7 +17,7 @@ $KVUE: possibly delisted; no price data found  (period=1mo)
 
 1 Failed download:
 ['KVUE']: possibly delisted; no price data found  (period=1mo)
-last bar by download: {'QQQ': {'1y': ['2026-12-29', '2026-12-30', '2026-12-31'], '1mo': ['2026-12-29', '2026-12-30', '2026-12-31']}, 'XLK': {'1y': ['2026-12-29', '2026-12-30', '2026-12-31'], '1mo': ['2026-12-29', '2026-12-30', '2026-12-31']}, '^GSPC': {'1y': ['2026-12-29', '2026-12-30', '2026-12-31'], '1mo': ['2026-12-29', '2026-12-30', '2026-12-31']}, '2YY=F': {'1y': ['2026-12-21'], '1mo': ['2026-12-21']}, 'BTC-USD': {'1y': ['2026-12-29', '2026-12-30', '2027-01-01'], '1mo': ['2026-12-29', '2026-12-30', '2027-01-01']}}
+last bar by download: {'QQQ': {'1y': ['2026-12-29', '2026-12-30', '2026-12-31'], '1mo': ['2026-12-29', '2026-12-30', '2026-12-31']}, 'XLK': {'1y': ['2026-12-29', '2026-12-30', '2026-12-31'], '1mo': ['2026-12-29', '2026-12-30', '2026-12-31']}, '^GSPC': {'1y': ['2026-12-29', '2026-12-30', '2026-12-31'], '1mo': ['2026-12-29', '2026-12-30', '2026-12-31']}, '2YY=F': {'1y': ['2026-12-21'], '1mo': ['2026-12-21']}, 'BTC-USD': {'1y': ['2026-12-30', '2026-12-31', '2027-01-01'], '1mo': ['2026-12-30', '2026-12-31', '2027-01-01']}}
 kept newer bars from the previous latest.json for 1 tickers
 final_through 2026-12-31; 568 tickers; missing 0; stale core []
-market.json: 163 assets; breadth sp500 501; screens drops 0 drops_5d 1 new_lows 6 near_lows 26; screen log 1582 hits; thermo {'date': '2026-12-31', 'us10y': 5.2, 'us10y_5d_bp': 17.2, 'wti': 80.64, 'wti_1m': -0.0668, 'dxy_1m': 0.026, 'smh_qqq_1m': -0.0661, 'sp500_above_ma50': 0.3573, 'ndx_above_ma50': 0.36, 'vix': 17.69}
+market.json: 163 assets; breadth sp500 501; screens drops 0 drops_5d 1 new_lows 6 near_lows 26; screen log 1582 hits; thermo {'date': '2026-12-31', 'us10y': 5.2, 'us10y_5d_bp': 17.2, 'wti': 80.87, 'wti_1m': -0.0641, 'dxy_1m': 0.026, 'smh_qqq_1m': -0.0661, 'sp500_above_ma50': 0.3573, 'ndx_above_ma50': 0.36, 'vix': 17.69}
